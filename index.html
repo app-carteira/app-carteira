@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Carteira</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png"><meta name="theme-color" content="#123f63"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Carteira">
+</head><body>
+<div id="app">
+  <header id="topo"><div id="marca"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="19" rx="4" fill="#fff"/><path d="M3 13h26" stroke="#123f63" stroke-width="3"/><rect x="19" y="16" width="10" height="6" rx="3" fill="#e8a317"/></svg>Carteira</div><h1 id="titulo">Carteira</h1><nav id="abas" aria-label="Seções"></nav><span id="sync" role="status"></span><button id="lanca" class="pri" data-a="lancar">Lançar</button></header>
+  <nav id="sub" aria-label="Páginas desta aba"></nav>
+  <aside id="lado" aria-label="Contas e tarefas"></aside>
+  <main id="tela" tabindex="-1"><p class="vazio">Abrindo os seus dados…</p></main>
+  <nav id="pe" aria-label="Atalhos"></nav>
+</div>
+<div id="dialogos"></div><div id="aviso" role="status" aria-live="polite"></div>
+<script src="config.js"></script><script src="lib/supabase.js"></script><script src="banco.js"></script><script src="core.js"></script><script src="app.js"></script>
+</body></html>
